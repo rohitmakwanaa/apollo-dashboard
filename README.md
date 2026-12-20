@@ -36,8 +36,8 @@ The sidebar filters (dates, specialty, city, booking channel, appointment type) 
 
 ## Data
 
-- `data/apollo_appointments_clean.csv`: cleaned appointments (75,000 rows, 54 columns)
-- `data/apollo_doctors_clean.csv`: cleaned doctors (320 rows, 15 columns)
+- `apollo_appointments_clean.csv`: cleaned appointments (75,000 rows, 54 columns)
+- `apollo_doctors_clean.csv`: cleaned doctors (320 rows, 15 columns)
 - `raw_data/`: the original files, used by the notebook
 
 ## Known data caveats
