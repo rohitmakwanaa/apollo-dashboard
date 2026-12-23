@@ -2,7 +2,7 @@
 
 An interactive Streamlit dashboard for Apollo Hospitals' appointment data, covering booking volume, no-shows, patient engagement, revenue, doctor quality and operational efficiency across 75,000 appointments and 320 doctors (2022–2024).
 
-Live app: https://rohitmakwanaa-apollo-dashboard-dashboard-f0elis.streamlit.app/
+Live app: https://apollodashboard-npt5bnpp58dk5ays34jbhc.streamlit.app/
 
 Repository: https://github.com/rohitmakwanaa/apollo-dashboard/tree/main
 
